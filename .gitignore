@@ -1,8 +1,7 @@
 node_modules
-.vscode
-.env
 .env/*
 
 src/config/logs/
 dist/config/logs/
 dist
+config.bat
